@@ -79,3 +79,7 @@ This project was developed to practise React components, page navigation, JavaSc
 **Project:** BlueTide Seafood Logistics Website  
 **Category:** Frontend Development  
 **Status:** Completed
+
+## Live Demo
+
+https://bluetideseafoodlogistics.vercel.app/
